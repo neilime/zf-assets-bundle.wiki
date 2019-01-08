@@ -143,7 +143,7 @@ A filter is a service that parse an asset file content, each supported extension
 
 ### How to change a filter
 
-In the assets_bundle configuration, you can define which filter you want to use. 
+In the assets_bundle configuration, you can define which filter you want to use. \
 Example, change the Javascript minifier filter:
 
 ```php
@@ -151,5 +151,20 @@ Example, change the Javascript minifier filter:
     \AssetsBundle\AssetFile\AssetFile::ASSET_JS => 'JsMinAssetFileFilter',
 ],
 ```
+
+### How to disable a default filter
+
+In the assets_bundle configuration, you can disable default filters. \
+Example, disable filters for image:
+
+```php
+'filters' => [
+    'png' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
+    'jpg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(), 
+    'jpeg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
+    'gif' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
+],
+```
+
 
 
