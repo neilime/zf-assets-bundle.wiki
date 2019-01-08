@@ -35,7 +35,7 @@ return [
             'scss' => [], // Declare scss files to include
             'media' => [], // Declare images to manage
 
-            / /Modules dedicated assets
+            // Modules dedicated assets
             'Test' =>  => [ // "Test" is the name of the module
 
                 'css' => [],
