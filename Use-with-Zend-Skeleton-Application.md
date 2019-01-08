@@ -14,7 +14,7 @@ composer update
 
 ### 3. Install _AssetsBundle_
 
-[/Installation]
+Follow the [[installation instructions|Installation]]
 
 ### 4. Install needed assets filters dependencies 
 
@@ -30,39 +30,42 @@ composer require tedivm/jshrink tubalmartin/cssmin
 mkdir -p data/AssetsBundle/processed public/cache
 ```
 
-### 6. Edit the application module configuration file `module/Application/config/module.config.php`, adding the configuration fragment below:
+### 6. Edit the application module configuration file `module/Application/config/module.config.php`
 
-    ```php
-    return [
-        //...
-        'assets_bundle' => [
-            'assets' => [
-                'css' => [
-                    'css',
-                ],
-                'js' => [
-                    'js/jquery-3.1.0.min.js',
-                    'js/bootstrap.min.js',
-                ],
-                'media' => [
-                    'img',
-                    'fonts',
-                ],
-            ]
-        ],
-        //...
-    ];
-    ```
+Adding the configuration fragment below:
+
+```php
+return [
+    //...
+    'assets_bundle' => [
+        'assets' => [
+            'css' => [
+                'css',
+            ],
+            'js' => [
+                'js/jquery-3.1.0.min.js',
+                'js/bootstrap.min.js',
+            ],
+            'media' => [
+                'img',
+                'fonts',
+            ],
+        ]
+    ],
+    //...
+];
+```
+
 ### 7. Edit layout file `module/Application/view/layout/layout.phtml`, removing prepend function for assets:
 
 ```php
-    // Remove these lines
+// Remove these lines
 
-    ->prependStylesheet($this->basePath() . '/css/bootstrap-responsive.min.css')
-    ->prependStylesheet($this->basePath() . '/css/style.css')
-    ->prependStylesheet($this->basePath() . '/css/bootstrap.min.css')
+->prependStylesheet($this->basePath() . '/css/bootstrap-responsive.min.css')
+->prependStylesheet($this->basePath() . '/css/style.css')
+->prependStylesheet($this->basePath() . '/css/bootstrap.min.css')
 
-     ->prependFile($this->basePath() . '/js/bootstrap.min.js')
-     ->prependFile($this->basePath() . '/js/jquery.min.js')
+ ->prependFile($this->basePath() . '/js/bootstrap.min.js')
+ ->prependFile($this->basePath() . '/js/jquery.min.js')
 ```
 ### 8. Save & Refresh.
