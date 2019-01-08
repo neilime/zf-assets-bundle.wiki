@@ -14,12 +14,7 @@ In the assets_bundle configuration, you can disabled filters for image :
 
 ## How to change Javascript minifier
 
-In the assets_bundle configuration, you can define which js filter you want to use in configuration
-```php
-'filters' => [
-    \AssetsBundle\AssetFile\AssetFile::ASSET_JS => 'JsMinAssetFileFilter',
-],
-```
+[[Change Javascript minifier filter|Configuration#how-to-change-a-filter]]
 
 # Common errors
 
