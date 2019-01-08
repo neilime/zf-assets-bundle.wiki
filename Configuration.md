@@ -141,4 +141,15 @@ A filter is a service that parse an asset file content, each supported extension
 * __`JpegAssetFileFilter`__: Jpeg optimizer, it uses [gd2](http://php.net/manual/en/book.image.php)
 * __`GifAssetFileFilter`__: Gif optimizer, it uses [gd2](http://php.net/manual/en/book.image.php)
 
+### How to change a filter
+
+In the assets_bundle configuration, you can define which filter you want to use. 
+Example, change the Javascript minifier filter:
+
+```php
+'filters' => [
+    \AssetsBundle\AssetFile\AssetFile::ASSET_JS => 'JsMinAssetFileFilter',
+],
+```
+
 
