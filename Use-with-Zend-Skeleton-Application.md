@@ -54,8 +54,8 @@ mkdir -p data/AssetsBundle/processed public/cache
     ];
     ```
 ### 7. Edit layout file `module/Application/view/layout/layout.phtml`, removing prepend function for assets:
-    ```php
-     <?php
+
+```php
     // Remove these lines
 
     ->prependStylesheet($this->basePath() . '/css/bootstrap-responsive.min.css')
@@ -64,5 +64,5 @@ mkdir -p data/AssetsBundle/processed public/cache
 
      ->prependFile($this->basePath() . '/js/bootstrap.min.js')
      ->prependFile($this->basePath() . '/js/jquery.min.js')
-     ```
+```
 ### 8. Save & Refresh.
