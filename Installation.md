@@ -22,7 +22,8 @@ Now install needed assets filters dependencies (none are required by default)
     return array(
         'modules' => array(
             // ...
-            'AssetsBundle',
+	   'AssetsBundle',
+           'Zend\Mvc\Console',
             // ...
         ),
         // ...
