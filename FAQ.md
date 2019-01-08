@@ -2,15 +2,7 @@
 
 ## How to disable media optimization
 
-In the assets_bundle configuration, you can disabled filters for image :
-
-```php
-'filters' => [
-    'png' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
-    'jpg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(), 'jpeg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
-    'gif' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
-],
-```
+[[Disable filters for image|Configuration#how-to-disable-a-default-filter]]
 
 ## How to change Javascript minifier
 
