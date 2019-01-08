@@ -18,7 +18,7 @@ Follow the [[installation instructions|Installation]]
 
 ### 4. Install needed assets filters dependencies 
 
-The skeleton application uses css and js files so we have install 
+The skeleton application uses css and js files so we have install [tedivm/jshrink](https://github.com/tedivm/jshrink) & [tubalmartin/cssmin](https://github.com/tubalmartin/cssmin) :
 
 ```shell
 composer require tedivm/jshrink tubalmartin/cssmin
