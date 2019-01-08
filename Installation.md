@@ -1,10 +1,17 @@
-# Main Setup
+# Setup
 
-## With composer
+# Install dependencies
 
 ```shel
 $ composer require neilime/zf-assets-bundle
 ```
+
+Now install needed assets filters dependencies (none are required by default)
+
+* Js : `composer require tedivm/jshrink` (default) or `composer require mrclay/jsmin-php`
+* Css : `composer require tubalmartin/cssmin`
+* Less : `composer require oyejorge/less.php tubalmartin/cssmin` (default) or `composer require neilime/lessphp tubalmartin/cssmin`
+* Scss : `composer require leafo/scssphp tubalmartin/cssmin`
 
 ## Post installation
 
