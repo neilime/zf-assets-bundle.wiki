@@ -1,5 +1,5 @@
-[![Beerpay](https://beerpay.io/neilime/zf-assets-bundle/badge.svg)](https://beerpay.io/neilime/zf-assets-bundle)
 [![Build Status](https://travis-ci.org/neilime/zf-assets-bundle.svg?branch=master)](https://travis-ci.org/neilime/zf-assets-bundle)
 [![Latest Stable Version](https://poser.pugx.org/neilime/zf-assets-bundle/v/stable.svg)](https://packagist.org/packages/neilime/zf-assets-bundle)
 [![Total Downloads](https://poser.pugx.org/neilime/zf-assets-bundle/downloads.svg)](https://packagist.org/packages/neilime/zf-assets-bundle)
 [![Coverage Status](https://coveralls.io/repos/github/neilime/zf-assets-bundle/badge.svg?branch=master)](https://coveralls.io/github/neilime/zf-assets-bundle?branch=master)
+[![Beerpay](https://beerpay.io/neilime/zf-assets-bundle/badge.svg)](https://beerpay.io/neilime/zf-assets-bundle)
